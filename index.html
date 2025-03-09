@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="./icons/family_star.png" type="image/svg" />
+    <link rel="stylesheet" type="text/css" media="screen" href="style.css" />
+    <link rel="stylesheet" href="./fonts.css" />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      media="screen"
+      href="style-footer.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      media="screen"
+      href="style-header.css"
+    />
+
+    <title>Fotogram</title>
+    <script src="./dialogTemplate.js"></script>
+    <script src="./script.js"></script>
+  </head>
+
+  <body onload="init();">
+    <header class="header" w3-include-html="templates/header.html">
+      <img
+        disableTextSelection
+        class="logo-header disable-text-selection"
+        alt="Fotogram Logo"
+        src="./icons/logo_fotogram.svg"
+      />
+    </header>
+
+    <main>
+      <section class="section">
+        <h1 class="title disable-text-selection">Your personal photo album</h1>
+        <div id="gallery" class="gallery disable-text-selection"></div>
+      </section>
+    </main>
+
+    <div
+      id="imgOverlay"
+      class="disable-text-selection"
+      onclick="closeImage()"
+    ></div>
+
+    <footer class="footer" w3-include-html="templates/footer.html">
+      <div class="footer-content">
+        <img
+          class="logo-rockviktor disable-text-selection"
+          alt="RockViktor Logo"
+          src="./icons/rockviktor-logo.webp"
+        />
+        <span class="viktor-span disable-text-selection"
+          >© 2025 Viktor Wilhelm Album</span
+        >
+      </div>
+    </footer>
+  </body>
+</html>
+<div class="klo"></div>

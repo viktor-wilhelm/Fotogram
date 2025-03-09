@@ -1,0 +1,11 @@
+.header {
+  background-color: #07262f;
+  height: 10vh;
+  display: flex;
+  align-items: flex-start;
+  padding: clamp(1rem, 0.9vw + 1.8rem, 1rem);
+}
+  
+  .logo-header {
+    height: clamp(1.5rem, 3vw + 1.8rem, 2rem);
+  }
