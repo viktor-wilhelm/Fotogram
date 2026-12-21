@@ -1,6 +1,7 @@
 .header {
   background-color: #07262f;
   height: 10vh;
+  flex-shrink: 0;
   display: flex;
   align-items: flex-start;
   padding: clamp(1rem, 0.9vw + 1.8rem, 1rem);
