@@ -7,6 +7,15 @@
 body {
   font-family: poppins, sans-serif;
   background-color: #031216;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
 }
 
 .section {
@@ -14,7 +23,8 @@ body {
   flex-direction: column;
   align-items: center;
   justify-content: flex-start;
-  height: calc(100vh - 20vh);
+  flex: 1;
+  min-height: 25rem;
   position: relative;
 }
 
